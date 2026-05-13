@@ -1,0 +1,13 @@
+title: Kegel Flow — Legal
+description: Privacy Policy e Termini di Servizio dell'app Kegel Flow
+theme: jekyll-theme-minimal
+markdown: kramdown
+permalink: /:basename
+
+# Header / footer minimi — niente logo, niente repo link (è una pagina legale)
+show_downloads: false
+
+# Esclude il README dal sito generato (è una guida operativa interna)
+exclude:
+  - README.md
+  - _config.yml
