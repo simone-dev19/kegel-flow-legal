@@ -6,7 +6,7 @@ title: Terms of Service — Kegel Flow
 # Terms of Service — Kegel Flow
 
 **Last updated:** April 8, 2026
-**Provider:** Simone Pirovani
+**Provider:** Simone Pirovano
 **Contact email:** simonepirovanog@gmail.com
 **App:** Kegel Flow (iOS)
 

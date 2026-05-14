@@ -6,7 +6,7 @@ title: Privacy Policy — Kegel Flow
 # Privacy Policy — Kegel Flow
 
 **Last updated:** April 8, 2026
-**Data controller:** Simone Pirovani
+**Data controller:** Simone Pirovano
 **Contact email:** simonepirovanog@gmail.com
 **App:** Kegel Flow (iOS)
 

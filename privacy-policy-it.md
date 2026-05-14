@@ -6,9 +6,8 @@ title: Privacy Policy — Kegel Flow
 # Privacy Policy — Kegel Flow
 
 **Ultima modifica:** 8 aprile 2026
-**Titolare del trattamento:** Simone Pirovani
-**Email di contatto:** simonepirovanog@gmail.com
 **App:** Kegel Flow (iOS)
+**Email di contatto:** kegelflow.app@gmail.com
 
 ---
 
@@ -94,7 +93,11 @@ Questa Privacy Policy può essere aggiornata in futuro per riflettere modifiche 
 
 Per qualsiasi domanda relativa a questa Privacy Policy o al trattamento dei dati personali:
 
-**Email:** simonepirovanog@gmail.com
+**Email:** kegelflow.app@gmail.com
+
+## 13. Titolare del trattamento
+
+Ai sensi e per gli effetti dell'art. 13 GDPR, il titolare del trattamento dei dati ai fini di legge è **Simone Pirovano**, sviluppatore indipendente dell'app Kegel Flow, raggiungibile tramite l'email di contatto sopra indicata. La presente sezione è inserita esclusivamente per finalità di adempimento normativo.
 
 ---
 

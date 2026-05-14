@@ -6,9 +6,8 @@ title: Termini di Servizio — Kegel Flow
 # Termini di Servizio — Kegel Flow
 
 **Ultima modifica:** 8 aprile 2026
-**Fornitore:** Simone Pirovani
-**Email di contatto:** simonepirovanog@gmail.com
 **App:** Kegel Flow (iOS)
+**Email di contatto:** kegelflow.app@gmail.com
 
 ---
 
@@ -108,7 +107,11 @@ I presenti Termini sono regolati dalla legge italiana. Per qualsiasi controversi
 
 Per qualsiasi domanda relativa ai presenti Termini di Servizio:
 
-**Email:** simonepirovanog@gmail.com
+**Email:** kegelflow.app@gmail.com
+
+## 14. Fornitore
+
+Il fornitore dell'app Kegel Flow ai fini di legge è **Simone Pirovano**, sviluppatore indipendente, raggiungibile tramite l'email di contatto sopra indicata. La presente sezione è inserita esclusivamente per finalità di adempimento normativo (D.Lgs. 70/2003 — Commercio elettronico).
 
 ---
 
